@@ -22,3 +22,37 @@
 ## 原始文档
 
 - [商业逻辑学习计划.pdf](docs/商业逻辑学习计划.pdf)
+
+## GitHub 仓库
+
+- 用户名：`huangxl-github`
+- 仓库名：`business-logic-learning`
+- 地址：https://github.com/huangxl-github/business-logic-learning
+
+### 首次上传（只需做一次）
+
+**第 1 步**：在浏览器打开 https://github.com/new ，填写：
+
+| 字段 | 填写内容 |
+|------|----------|
+| Repository name | `business-logic-learning` |
+| Description | 6个月商业逻辑闭环学习计划 |
+| Public / Private | 按需选择 |
+| 其他选项 | **不要**勾选 "Add a README"（本地已有内容） |
+
+点击 **Create repository**。
+
+**第 2 步**：在项目文件夹打开 PowerShell，执行：
+
+```powershell
+cd "d:\cursor_study\商业逻辑学习"
+git push -u origin main
+```
+
+若提示登录，按浏览器或弹窗完成 GitHub 授权即可。
+
+### 一键脚本（需先登录 gh）
+
+```powershell
+.\scripts\push-to-github.ps1
+```
